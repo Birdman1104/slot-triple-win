@@ -4,16 +4,16 @@
       "frame": {
         "x": 3,
         "y": 3,
-        "w": 287,
-        "h": 81
+        "w": 282,
+        "h": 78
       },
       "rotated": false,
       "trimmed": true,
       "spriteSourceSize": {
-        "x": 2,
-        "y": 2,
-        "w": 287,
-        "h": 81
+        "x": 4,
+        "y": 4,
+        "w": 282,
+        "h": 78
       },
       "sourceSize": {
         "w": 291,
@@ -27,7 +27,7 @@
     "ice_win_2.png": {
       "frame": {
         "x": 3,
-        "y": 90,
+        "y": 87,
         "w": 263,
         "h": 268
       },
@@ -50,7 +50,7 @@
     },
     "ice_1.png": {
       "frame": {
-        "x": 296,
+        "x": 291,
         "y": 3,
         "w": 266,
         "h": 262
@@ -75,7 +75,7 @@
     "ice_win_1.png": {
       "frame": {
         "x": 3,
-        "y": 359,
+        "y": 356,
         "w": 266,
         "h": 263
       },
@@ -99,16 +99,16 @@
     "ice_2.png": {
       "frame": {
         "x": 275,
-        "y": 359,
-        "w": 262,
+        "y": 356,
+        "w": 261,
         "h": 265
       },
       "rotated": true,
       "trimmed": true,
       "spriteSourceSize": {
-        "x": 29,
+        "x": 30,
         "y": 22,
-        "w": 262,
+        "w": 261,
         "h": 265
       },
       "sourceSize": {
@@ -127,8 +127,8 @@
     "image": "slotMachine.png",
     "format": "RGBA8888",
     "size": {
-      "w": 561,
-      "h": 625
+      "w": 556,
+      "h": 622
     },
     "scale": 1
   }

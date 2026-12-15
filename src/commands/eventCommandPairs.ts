@@ -6,6 +6,7 @@ import {
   errorPopupHideCompleteCommand,
   initModelsCommand,
   minusButtonClickCommand,
+  onAutoSpinStepCommand,
   onFlashButtonClickCommand,
   onMusicButtonClickCommand,
   onShowGameCommand,
@@ -20,10 +21,6 @@ import {
   winLinesShowCompleteCommand,
   winningsShowCompleteCommand,
 } from "./GameCommands";
-
-export const unmapCommands = (): void => {
-  eventCommandPairs.forEach((pair) => lego.command.off(pair.event, pair.command));
-};
 
 export const mapCommands = (): void => {
   eventCommandPairs.forEach((pair) => lego.command.on(pair.event, pair.command));
@@ -45,6 +42,10 @@ export const eventCommandPairs: { event: any; command: any }[] = [
   {
     event: UIEvents.SpinButtonClick,
     command: onSpinButtonClickCommand,
+  },
+  {
+    event: SlotMachineViewEvents.AutoSpinStep,
+    command: onAutoSpinStepCommand,
   },
   {
     event: UIEvents.PlusButtonClick,

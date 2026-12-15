@@ -120,7 +120,6 @@ export class MenuButton extends Container {
 export class MenuToggle extends Container {
   private bkg!: Sprite;
   private buttons: MenuButton[] = [];
-  private closeBtn!: Sprite;
 
   constructor(private isLandscape: boolean) {
     super();
@@ -163,7 +162,6 @@ export class MenuToggle extends Container {
       this.addChild(button);
       this.buttons.push(button);
     });
-
   }
 
   private onMusicStateUpdate(value: SoundState): void {
@@ -188,89 +186,21 @@ export class MenuToggle extends Container {
   }
 }
 
-export class MenuLandscapeView extends Container {
+/** Shared landscape/portrait menu chrome — open/close + toggle panel. */
+class MenuChromeView extends Container {
   private menuButton!: Sprite;
   private closeButton!: Sprite;
   private menu!: MenuToggle;
 
-  constructor() {
-    super();
-    this.build();
-  }
-
-  public hideToggle(): void {
-    this.menu.hide();
-  }
-
-  private build(): void {
-    this.buildMenuButton();
-    this.buildCloseButton();
-    this.buildMenu();
-  }
-
-  private buildMenuButton(): void {
-    this.menuButton = makeSprite(uiMenuBtnL());
-    this.menuButton.eventMode = "static";
-    this.menuButton.on("pointerdown", () => {
-      this.emit("clicked");
-      this.menu.show();
-      this.menuButton.eventMode = "none";
-      this.closeButton.eventMode = "none";
-    });
-    this.addChild(this.menuButton);
-  }
-
-  private buildCloseButton(): void {
-    this.closeButton = makeSprite(uiMenuCloseBtnL());
-    this.closeButton.visible = false;
-
-    this.closeButton.on("pointerdown", () => {
-      this.menu.hide();
-      this.menuButton.eventMode = "none";
-      this.closeButton.eventMode = "none";
-    });
-    this.addChild(this.closeButton);
-  }
-
-  private buildMenu(): void {
-    this.menu = new MenuToggle(true);
-    this.menu.visible = false;
-    this.menu.hide();
-
-    this.menu.on("menuClosed", () => {
-      if (!this.menu.visible) {
-        this.menu.visible = true;
-      }
-
-      this.closeButton.visible = false;
-      this.menuButton.visible = true;
-
-      this.menuButton.eventMode = "static";
-      this.closeButton.eventMode = "none";
-    });
-
-    this.menu.on("menuOpened", () => {
-      this.closeButton.visible = true;
-      this.menuButton.visible = false;
-
-      this.menuButton.eventMode = "none";
-      this.closeButton.eventMode = "static";
-    });
-    this.addChild(this.menu);
-  }
-}
-
-export class MenuPortraitView extends Container {
-  private menuButton!: Sprite;
-  private closeButton!: Sprite;
-  private menu!: MenuToggle;
-
-  constructor() {
+  constructor(private isLandscape: boolean) {
     super();
     this.build();
   }
 
   public getBounds(): Rectangle {
+    if (this.isLandscape) {
+      return super.getBounds();
+    }
     return new Rectangle(-80, -80, 171, 171);
   }
 
@@ -279,9 +209,15 @@ export class MenuPortraitView extends Container {
   }
 
   private build(): void {
-    this.buildMenu();
-    this.buildCloseButton();
-    this.buildMenuButton();
+    if (this.isLandscape) {
+      this.buildMenuButton();
+      this.buildCloseButton();
+      this.buildMenu();
+    } else {
+      this.buildMenu();
+      this.buildCloseButton();
+      this.buildMenuButton();
+    }
   }
 
   private buildMenuButton(): void {
@@ -292,26 +228,34 @@ export class MenuPortraitView extends Container {
       this.menu.show();
       this.menuButton.eventMode = "none";
       this.closeButton.eventMode = "none";
-      hideToggle(this.menuButton);
+      if (!this.isLandscape) {
+        hideToggle(this.menuButton);
+      }
     });
     this.addChild(this.menuButton);
   }
 
   private buildCloseButton(): void {
-    this.closeButton = makeSprite(uiMenuCloseBtnP());
-    this.closeButton.scale.set(0);
+    this.closeButton = makeSprite(this.isLandscape ? uiMenuCloseBtnL() : uiMenuCloseBtnP());
+    if (this.isLandscape) {
+      this.closeButton.visible = false;
+    } else {
+      this.closeButton.scale.set(0);
+    }
 
     this.closeButton.on("pointerdown", () => {
       this.menu.hide();
       this.menuButton.eventMode = "none";
       this.closeButton.eventMode = "none";
-      hideToggle(this.closeButton);
+      if (!this.isLandscape) {
+        hideToggle(this.closeButton);
+      }
     });
     this.addChild(this.closeButton);
   }
 
   private buildMenu(): void {
-    this.menu = new MenuToggle(false);
+    this.menu = new MenuToggle(this.isLandscape);
     this.menu.visible = false;
     this.menu.hide();
 
@@ -319,20 +263,43 @@ export class MenuPortraitView extends Container {
       if (!this.menu.visible) {
         this.menu.visible = true;
       }
-      showToggle(this.menuButton);
-      hideToggle(this.closeButton);
+
+      if (this.isLandscape) {
+        this.closeButton.visible = false;
+        this.menuButton.visible = true;
+      } else {
+        showToggle(this.menuButton);
+        hideToggle(this.closeButton);
+      }
 
       this.menuButton.eventMode = "static";
       this.closeButton.eventMode = "none";
     });
 
     this.menu.on("menuOpened", () => {
-      hideToggle(this.menuButton);
-      showToggle(this.closeButton, 1.2);
+      if (this.isLandscape) {
+        this.closeButton.visible = true;
+        this.menuButton.visible = false;
+      } else {
+        hideToggle(this.menuButton);
+        showToggle(this.closeButton, 1.2);
+      }
 
       this.menuButton.eventMode = "none";
       this.closeButton.eventMode = "static";
     });
     this.addChild(this.menu);
+  }
+}
+
+export class MenuLandscapeView extends MenuChromeView {
+  constructor() {
+    super(true);
+  }
+}
+
+export class MenuPortraitView extends MenuChromeView {
+  constructor() {
+    super(false);
   }
 }

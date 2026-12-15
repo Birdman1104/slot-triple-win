@@ -4,16 +4,16 @@
       "frame": {
         "x": 3,
         "y": 3,
-        "w": 774,
-        "h": 269
+        "w": 771,
+        "h": 267
       },
       "rotated": false,
       "trimmed": true,
       "spriteSourceSize": {
         "x": 0,
-        "y": 2,
-        "w": 774,
-        "h": 269
+        "y": 4,
+        "w": 771,
+        "h": 267
       },
       "sourceSize": {
         "w": 776,
@@ -27,16 +27,16 @@
     "shadow_right.png": {
       "frame": {
         "x": 3,
-        "y": 278,
-        "w": 595,
+        "y": 276,
+        "w": 593,
         "h": 295
       },
       "rotated": false,
       "trimmed": true,
       "spriteSourceSize": {
-        "x": 3,
+        "x": 5,
         "y": 2,
-        "w": 595,
+        "w": 593,
         "h": 295
       },
       "sourceSize": {
@@ -55,8 +55,8 @@
     "image": "shadows.png",
     "format": "RGBA8888",
     "size": {
-      "w": 780,
-      "h": 576
+      "w": 777,
+      "h": 574
     },
     "scale": 1
   }

@@ -35,6 +35,17 @@ export const onShowGameCommand = (): void => {
   Head.gameModel?.idleSlotMachine();
 };
 
+const startSpinFromIdle = (): void => {
+  if (Head.gameModel?.isBlockedAction) return;
+
+  if (Head.playerModel?.spin()) {
+    lego.event.emit(SlotMachineViewEvents.UpdateUIBalance);
+    Head.gameModel?.slotMachine?.spin(Head.playerModel?.bet as number);
+  } else {
+    Head.gameModel?.slotMachine?.setError();
+  }
+};
+
 export const onSpinButtonClickCommand = () => {
   if (Head.playerModel && isNaN(Head.playerModel.bet)) return;
   if (Head.gameModel?.state !== GameState.Game) return;
@@ -50,14 +61,16 @@ export const onSpinButtonClickCommand = () => {
     return;
   }
 
-  if (Head.gameModel?.isBlockedAction) return;
+  startSpinFromIdle();
+};
 
-  if (Head.playerModel?.spin()) {
-    lego.event.emit(SlotMachineViewEvents.UpdateUIBalance);
-    Head.gameModel?.slotMachine?.spin(Head.playerModel?.bet as number);
-  } else {
-    Head.gameModel?.slotMachine?.setError();
-  }
+/** Auto-spin continuation — same deduct/spin path without treating it as a UI click. */
+export const onAutoSpinStepCommand = () => {
+  if (Head.playerModel && isNaN(Head.playerModel.bet)) return;
+  if (Head.gameModel?.state !== GameState.Game) return;
+  if (Head.gameModel?.slotMachine?.state !== SlotMachineState.Idle) return;
+
+  startSpinFromIdle();
 };
 
 export const plusButtonClickCommand = (): void => {

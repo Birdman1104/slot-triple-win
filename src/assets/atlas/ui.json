@@ -4,16 +4,16 @@
       "frame": {
         "x": 3,
         "y": 3,
-        "w": 1420,
-        "h": 729
+        "w": 1410,
+        "h": 720
       },
       "rotated": false,
       "trimmed": true,
       "spriteSourceSize": {
-        "x": 6,
-        "y": 7,
-        "w": 1420,
-        "h": 729
+        "x": 11,
+        "y": 13,
+        "w": 1410,
+        "h": 720
       },
       "sourceSize": {
         "w": 1432,
@@ -27,17 +27,17 @@
     "error_p.png": {
       "frame": {
         "x": 3,
-        "y": 738,
-        "w": 639,
-        "h": 498
+        "y": 729,
+        "w": 628,
+        "h": 489
       },
       "rotated": false,
       "trimmed": true,
       "spriteSourceSize": {
-        "x": 1,
-        "y": 7,
-        "w": 639,
-        "h": 498
+        "x": 6,
+        "y": 13,
+        "w": 628,
+        "h": 489
       },
       "sourceSize": {
         "w": 640,
@@ -50,18 +50,18 @@
     },
     "red_triangle.png": {
       "frame": {
-        "x": 648,
-        "y": 738,
-        "w": 210,
-        "h": 193
+        "x": 637,
+        "y": 729,
+        "w": 208,
+        "h": 190
       },
       "rotated": true,
       "trimmed": true,
       "spriteSourceSize": {
-        "x": 7,
-        "y": 6,
-        "w": 210,
-        "h": 193
+        "x": 8,
+        "y": 8,
+        "w": 208,
+        "h": 190
       },
       "sourceSize": {
         "w": 222,
@@ -74,8 +74,8 @@
     },
     "close_button.png": {
       "frame": {
-        "x": 648,
-        "y": 954,
+        "x": 637,
+        "y": 943,
         "w": 36,
         "h": 36
       },
@@ -103,8 +103,8 @@
     "image": "ui.png",
     "format": "RGBA8888",
     "size": {
-      "w": 1426,
-      "h": 1239
+      "w": 1416,
+      "h": 1221
     },
     "scale": 1
   }

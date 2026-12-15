@@ -7,7 +7,7 @@ export default defineConfig({
   build: {
     target: "esnext",
     minify: true,
-    assetsInlineLimit: Infinity,
+    assetsInlineLimit: 4096,
     cssCodeSplit: false,
     modulePreload: false,
     sourcemap: false,

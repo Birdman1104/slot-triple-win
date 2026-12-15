@@ -1,27 +1,27 @@
 // @ts-nocheck
 
-import introPng from "../atlas/intro.png?inline";
+import introPng from "../atlas/intro.png";
 import introJson from "../atlas/intro.json";
 
-import shadowsPng from "../atlas/shadows.png?inline";
+import shadowsPng from "../atlas/shadows.png";
 import shadowsJson from "../atlas/shadows.json";
 
-import slotMachinePng from "../atlas/slotMachine.png?inline";
+import slotMachinePng from "../atlas/slotMachine.png";
 import slotMachineJson from "../atlas/slotMachine.json";
 
-import symbolsPng from "../atlas/symbols.png?inline";
+import symbolsPng from "../atlas/symbols.png";
 import symbolsJson from "../atlas/symbols.json";
 
-import uiPng from "../atlas/ui.png?inline";
+import uiPng from "../atlas/ui.png";
 import uiJson from "../atlas/ui.json";
 
-import ui_lPng from "../atlas/ui_l.png?inline";
+import ui_lPng from "../atlas/ui_l.png";
 import ui_lJson from "../atlas/ui_l.json";
 
-import ui_pPng from "../atlas/ui_p.png?inline";
+import ui_pPng from "../atlas/ui_p.png";
 import ui_pJson from "../atlas/ui_p.json";
 
-import winsPng from "../atlas/wins.png?inline";
+import winsPng from "../atlas/wins.png";
 import winsJson from "../atlas/wins.json";
 
 export const ATLASES = [

@@ -18,6 +18,7 @@ export const SlotMachineViewEvents = {
   WinLinesShowComplete: "SlotMachineViewEventsWinLinesShowComplete",
   WinningsShowComplete: "SlotMachineViewEventsWinningsShowComplete",
   StopComplete: "SlotMachineViewEventsStopComplete",
+  AutoSpinStep: "SlotMachineViewEventsAutoSpinStep",
 
   UpdateUIBalance: "SlotMachineViewEventsUpdateUIBalance",
 };

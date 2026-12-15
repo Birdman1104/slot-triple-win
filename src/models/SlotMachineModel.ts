@@ -1,5 +1,5 @@
 import { lego } from "@armathai/lego";
-import { UIEvents } from "../events/MainEvents";
+import { SlotMachineViewEvents } from "../events/MainEvents";
 import { spin, SpinError } from "../slotLogic";
 import { last } from "../utils/Utils";
 import { ObservableModel } from "./ObservableModel";
@@ -163,7 +163,7 @@ export class SlotMachineModel extends ObservableModel {
       if (this.autoSpinCount === 0) {
         this.isAutoSpin = false;
       }
-      lego.event.emit(UIEvents.SpinButtonClick);
+      lego.event.emit(SlotMachineViewEvents.AutoSpinStep);
     }
   }
 

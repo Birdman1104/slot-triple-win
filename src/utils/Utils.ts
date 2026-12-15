@@ -2,13 +2,6 @@ import anime from "animejs";
 import { DisplayObject, Graphics, Point, Rectangle, Sprite, Text, Texture } from "pixi.js";
 import { SPRITESHEET } from "../assets/assetsNames/spritesheets";
 
-export const parseBase64JsonToObject = (base64: string): any => {
-  const slicedBase64 = base64.slice(29, base64.length);
-  const convertedJson = atob(slicedBase64);
-  const parsed = JSON.parse(convertedJson);
-  return parsed;
-};
-
 export const lp = (l: any, p: any): any => {
   const { clientWidth: w, clientHeight: h } = document.body;
   return w > h ? l : p;

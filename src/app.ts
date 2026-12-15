@@ -1,4 +1,4 @@
-import { lego, legoLogger } from "@armathai/lego";
+import { lego } from "@armathai/lego";
 import { Application, Assets, Spritesheet } from "pixi.js";
 import Stats from "stats.js";
 import { ATLASES } from "./assets/assetsNames/atlases.ts";
@@ -37,7 +37,6 @@ class App extends Application {
     // @ts-ignore
     if (process.env.NODE_ENV !== "production") {
       this.initStats();
-      // this.initLego();
     }
     await this.loadAssets();
     this.stage.setBkg();
@@ -113,10 +112,6 @@ class App extends Application {
     this.ticker.add(() => {
       stats.update();
     });
-  }
-
-  private initLego(): void {
-    legoLogger.start(lego, Object.freeze({}));
   }
 }
 

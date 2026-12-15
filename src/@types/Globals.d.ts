@@ -36,14 +36,6 @@ interface TextConfig {
   style: Partial<ITextStyle>;
 }
 
-type ServerResponse = {
-  id?: number;
-  win: number;
-  multiplier: number;
-  grid: SYMBOL_TYPE[][];
-  wins: { symbol: SYMBOL_TYPE; win: number }[];
-};
-
 type ReelsResult = ReelResult[];
 type ReelResult = string[];
 type WinningLine = number[];

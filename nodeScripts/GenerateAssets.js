@@ -122,18 +122,30 @@ async function generateSingleAtlas(data, name) {
     })
   );
   options.textureName = name;
-  texturePacker(assets, options, async (files, error) => {
-    if (error) throw error;
-    for (const item of files) {
-      let itemPath = join(assetsPath, `atlas/${item.name}`);
-      const ext = getFileExtensionFromPath(itemPath);
-      if (ext === "json") {
-        const path = itemPath.slice(0, itemPath.lastIndexOf("."));
-        itemPath = `${path}.${ext}`;
+
+  await new Promise((resolve, reject) => {
+    texturePacker(assets, options, async (files, error) => {
+      if (error) {
+        reject(error);
+        return;
       }
-      await fs.appendFile(itemPath, item.buffer);
-    }
+      try {
+        for (const item of files) {
+          let itemPath = join(assetsPath, `atlas/${item.name}`);
+          const ext = getFileExtensionFromPath(itemPath);
+          if (ext === "json") {
+            const path = itemPath.slice(0, itemPath.lastIndexOf("."));
+            itemPath = `${path}.${ext}`;
+          }
+          await fs.writeFile(itemPath, item.buffer);
+        }
+        resolve();
+      } catch (err) {
+        reject(err);
+      }
+    });
   });
+
   const json = `${join(assetsPath, "atlas")}/${name}.json`;
   const png = `${join(assetsPath, "atlas")}/${name}.png`;
   return { name, json: getShorterPath(json, "src"), png: getShorterPath(png, "src") };
@@ -160,7 +172,7 @@ async function generateAtlases() {
     let str = `// @ts-nocheck\n\n`;
     for (const data of atlases) {
       const jsonPath = `'..${data.json.split("assets")[1]}'`;
-      const pngPath = `'..${data.png.split("assets")[1]}?inline'`;
+      const pngPath = `'..${data.png.split("assets")[1]}'`;
       str += `import ${data.name}Png from ${pngPath};\n`;
       str += `import ${data.name}Json from ${jsonPath};\n\n`;
     }

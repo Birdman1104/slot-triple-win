@@ -52,16 +52,16 @@
       "frame": {
         "x": 3,
         "y": 745,
-        "w": 274,
-        "h": 271
+        "w": 268,
+        "h": 268
       },
       "rotated": false,
       "trimmed": true,
       "spriteSourceSize": {
-        "x": 5,
-        "y": 5,
-        "w": 274,
-        "h": 271
+        "x": 8,
+        "y": 7,
+        "w": 268,
+        "h": 268
       },
       "sourceSize": {
         "w": 282,
@@ -74,7 +74,7 @@
     },
     "spin_button.png": {
       "frame": {
-        "x": 283,
+        "x": 277,
         "y": 745,
         "w": 160,
         "h": 174
@@ -98,18 +98,18 @@
     },
     "line.png": {
       "frame": {
-        "x": 283,
+        "x": 277,
         "y": 925,
         "w": 3,
-        "h": 166
+        "h": 170
       },
       "rotated": true,
-      "trimmed": true,
+      "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
-        "y": 3,
+        "y": 0,
         "w": 3,
-        "h": 166
+        "h": 170
       },
       "sourceSize": {
         "w": 3,
@@ -120,44 +120,20 @@
         "y": 0.5
       }
     },
-    "buy_bonus.png": {
-      "frame": {
-        "x": 449,
-        "y": 745,
-        "w": 164,
-        "h": 164
-      },
-      "rotated": false,
-      "trimmed": true,
-      "spriteSourceSize": {
-        "x": 4,
-        "y": 4,
-        "w": 164,
-        "h": 164
-      },
-      "sourceSize": {
-        "w": 171,
-        "h": 171
-      },
-      "pivot": {
-        "x": 0.5,
-        "y": 0.5
-      }
-    },
     "menu.png": {
       "frame": {
-        "x": 619,
+        "x": 443,
         "y": 745,
-        "w": 164,
-        "h": 164
+        "w": 170,
+        "h": 170
       },
       "rotated": false,
       "trimmed": true,
       "spriteSourceSize": {
-        "x": 4,
-        "y": 4,
-        "w": 164,
-        "h": 164
+        "x": 1,
+        "y": 1,
+        "w": 170,
+        "h": 170
       },
       "sourceSize": {
         "w": 171,
@@ -170,18 +146,18 @@
     },
     "menu_close.png": {
       "frame": {
-        "x": 859,
-        "y": 3,
-        "w": 164,
-        "h": 164
+        "x": 619,
+        "y": 745,
+        "w": 170,
+        "h": 170
       },
       "rotated": false,
       "trimmed": true,
       "spriteSourceSize": {
-        "x": 4,
-        "y": 4,
-        "w": 164,
-        "h": 164
+        "x": 1,
+        "y": 1,
+        "w": 170,
+        "h": 170
       },
       "sourceSize": {
         "w": 171,
@@ -195,17 +171,41 @@
     "multiple_spins_bkg.png": {
       "frame": {
         "x": 859,
-        "y": 173,
-        "w": 164,
-        "h": 164
+        "y": 3,
+        "w": 170,
+        "h": 170
       },
       "rotated": false,
       "trimmed": true,
       "spriteSourceSize": {
-        "x": 4,
-        "y": 4,
-        "w": 164,
-        "h": 164
+        "x": 1,
+        "y": 1,
+        "w": 170,
+        "h": 170
+      },
+      "sourceSize": {
+        "w": 171,
+        "h": 171
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "buy_bonus.png": {
+      "frame": {
+        "x": 859,
+        "y": 179,
+        "w": 167,
+        "h": 168
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3,
+        "y": 3,
+        "w": 167,
+        "h": 168
       },
       "sourceSize": {
         "w": 171,
@@ -219,7 +219,7 @@
     "spin_btn_stop.png": {
       "frame": {
         "x": 859,
-        "y": 343,
+        "y": 352,
         "w": 138,
         "h": 140
       },
@@ -243,7 +243,7 @@
     "spin_btn_stop_disabled.png": {
       "frame": {
         "x": 859,
-        "y": 487,
+        "y": 496,
         "w": 138,
         "h": 140
       },
@@ -267,17 +267,17 @@
     "icon_bkg_green.png": {
       "frame": {
         "x": 859,
-        "y": 631,
-        "w": 118,
-        "h": 119
+        "y": 640,
+        "w": 116,
+        "h": 118
       },
       "rotated": true,
       "trimmed": true,
       "spriteSourceSize": {
-        "x": 3,
-        "y": 3,
-        "w": 118,
-        "h": 119
+        "x": 4,
+        "y": 5,
+        "w": 116,
+        "h": 118
       },
       "sourceSize": {
         "w": 123,
@@ -290,18 +290,18 @@
     },
     "icon_bkg.png": {
       "frame": {
-        "x": 789,
-        "y": 755,
-        "w": 118,
-        "h": 118
+        "x": 795,
+        "y": 762,
+        "w": 111,
+        "h": 109
       },
       "rotated": false,
       "trimmed": true,
       "spriteSourceSize": {
-        "x": 1,
-        "y": 1,
-        "w": 118,
-        "h": 118
+        "x": 4,
+        "y": 5,
+        "w": 111,
+        "h": 109
       },
       "sourceSize": {
         "w": 119,
@@ -314,18 +314,18 @@
     },
     "arrow_down.png": {
       "frame": {
-        "x": 455,
-        "y": 915,
-        "w": 100,
-        "h": 99
+        "x": 912,
+        "y": 762,
+        "w": 102,
+        "h": 102
       },
-      "rotated": true,
+      "rotated": false,
       "trimmed": true,
       "spriteSourceSize": {
-        "x": 2,
-        "y": 3,
-        "w": 100,
-        "h": 99
+        "x": 1,
+        "y": 1,
+        "w": 102,
+        "h": 102
       },
       "sourceSize": {
         "w": 103,
@@ -338,18 +338,18 @@
     },
     "arrow_up.png": {
       "frame": {
-        "x": 560,
-        "y": 915,
-        "w": 100,
-        "h": 99
+        "x": 912,
+        "y": 870,
+        "w": 102,
+        "h": 102
       },
-      "rotated": true,
+      "rotated": false,
       "trimmed": true,
       "spriteSourceSize": {
-        "x": 2,
-        "y": 3,
-        "w": 100,
-        "h": 99
+        "x": 1,
+        "y": 1,
+        "w": 102,
+        "h": 102
       },
       "sourceSize": {
         "w": 103,
@@ -362,7 +362,7 @@
     },
     "multiple_spins_icon.png": {
       "frame": {
-        "x": 283,
+        "x": 277,
         "y": 934,
         "w": 67,
         "h": 66
@@ -386,8 +386,8 @@
     },
     "music_icon.png": {
       "frame": {
-        "x": 984,
-        "y": 631,
+        "x": 983,
+        "y": 640,
         "w": 36,
         "h": 48
       },
@@ -410,8 +410,8 @@
     },
     "sound_icon.png": {
       "frame": {
-        "x": 984,
-        "y": 685,
+        "x": 983,
+        "y": 694,
         "w": 48,
         "h": 38
       },
@@ -434,8 +434,8 @@
     },
     "turbo_icon.png": {
       "frame": {
-        "x": 984,
-        "y": 739,
+        "x": 349,
+        "y": 934,
         "w": 38,
         "h": 48
       },
@@ -458,8 +458,8 @@
     },
     "info_icon.png": {
       "frame": {
-        "x": 913,
-        "y": 755,
+        "x": 393,
+        "y": 934,
         "w": 47,
         "h": 47
       },
@@ -482,8 +482,8 @@
     },
     "history_icon.png": {
       "frame": {
-        "x": 966,
-        "y": 793,
+        "x": 446,
+        "y": 934,
         "w": 44,
         "h": 44
       },
@@ -511,8 +511,8 @@
     "image": "ui_l.png",
     "format": "RGBA8888",
     "size": {
-      "w": 1026,
-      "h": 1019
+      "w": 1032,
+      "h": 1016
     },
     "scale": 1
   }
