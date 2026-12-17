@@ -1,4 +1,4 @@
-import { lego } from "@armathai/lego";
+import { lego } from "./lego";
 import { Container } from "pixi.js";
 import { MainGameEvents } from "./events/MainEvents.ts";
 import { lp } from "./utils/Utils.ts";

@@ -1,4 +1,4 @@
-import { lego } from "@armathai/lego";
+import { lego } from "../../lego";
 import { Container, Sprite, Text } from "pixi.js";
 import { betArrowBtnL } from "../../configs/spritesConfig";
 import { betTextConfig, betTitleConfig } from "../../configs/textConfig";

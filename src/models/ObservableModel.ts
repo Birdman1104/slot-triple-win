@@ -1,4 +1,4 @@
-import { lego } from "@armathai/lego";
+import { lego } from "../lego";
 
 export const getUUID = (() => {
   let i = 0;

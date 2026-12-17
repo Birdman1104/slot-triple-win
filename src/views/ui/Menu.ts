@@ -1,4 +1,4 @@
-import { lego } from "@armathai/lego";
+import { lego } from "../../lego";
 import { Container, Graphics, Rectangle, Sprite, Text, Texture } from "pixi.js";
 import {
   uiMenuBkgL,

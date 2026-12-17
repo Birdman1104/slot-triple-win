@@ -22,8 +22,8 @@
     "vite": "^7.0.0"
   },
   "dependencies": {
-    "@armathai/lego": "^5.0.9",
     "animejs": "^3.2.2",
+    "eventemitter3": "4.0.7",
     "pixi.js": "^7.4.3"
   }
 }

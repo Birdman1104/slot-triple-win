@@ -1,4 +1,4 @@
-import { lego } from "@armathai/lego";
+import { lego } from "../../lego";
 import { Container, Text } from "pixi.js";
 import { balanceTextConfig, balanceTitleConfig } from "../../configs/textConfig";
 import { SlotMachineViewEvents } from "../../events/MainEvents";

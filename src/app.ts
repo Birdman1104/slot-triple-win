@@ -1,4 +1,4 @@
-import { lego } from "@armathai/lego";
+import { lego } from "./lego";
 import { Application, Assets, Spritesheet } from "pixi.js";
 import Stats from "stats.js";
 import { ATLASES } from "./assets/assetsNames/atlases.ts";

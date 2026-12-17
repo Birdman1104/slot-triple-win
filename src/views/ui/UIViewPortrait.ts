@@ -1,4 +1,4 @@
-import { lego } from "@armathai/lego";
+import { lego } from "../../lego";
 import { PixiGrid, type ICellConfig } from "../../pixi-grid";
 import { Container, Rectangle, type Sprite } from "pixi.js";
 import { getUIViewGridConfig } from "../../configs/gridConfigs/uiViewGC";

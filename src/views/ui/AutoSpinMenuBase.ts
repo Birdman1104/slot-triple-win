@@ -1,4 +1,4 @@
-import { lego } from "@armathai/lego";
+import { lego } from "../../lego";
 import { Container, Graphics, Rectangle, Sprite, Text } from "pixi.js";
 import { autoSpinsButtonTextConfig } from "../../configs/textConfig";
 import { UIEvents } from "../../events/MainEvents";

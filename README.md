@@ -5,7 +5,7 @@ A 3×3 slot game built with Pixi.js, Lego (event/command framework), and Anime.j
 ## Tech Stack
 
 - **Pixi.js** – 2D WebGL rendering
-- **@armathai/lego** – Event-driven architecture, observable models, command mapping
+- **lego** (`src/lego`) – Event-driven architecture, observable models, command mapping (vendored; original npm package removed)
 - **pixi-grid** (`src/pixi-grid`) – Responsive layout (vendored; original npm package removed)
 - **Anime.js** – Animations (Make sure to use v3 docs - https://animejs.com/v3/documentation/)
 - **Howler** – Audio

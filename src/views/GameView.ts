@@ -1,4 +1,4 @@
-import { lego } from "@armathai/lego";
+import { lego } from "../lego";
 import { PixiGrid, type ICellConfig } from "../pixi-grid";
 import { getGameViewGridConfig } from "../configs/gridConfigs/gameViewGC";
 import { dockLeftShadowConfig, dockRightShadowConfig, leafConfig } from "../configs/spritesConfig";

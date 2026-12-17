@@ -1,4 +1,4 @@
-import { lego } from "@armathai/lego";
+import { lego } from "../lego";
 import { MainGameEvents, SlotMachineViewEvents, UIEvents } from "../events/MainEvents";
 import { GameState } from "../models/GameModel";
 import Head from "../models/Head";

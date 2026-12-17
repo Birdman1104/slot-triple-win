@@ -1,4 +1,4 @@
-import { lego } from "@armathai/lego";
+import { lego } from "../lego";
 import { PixiGrid, type ICellConfig } from "../pixi-grid";
 import anime from "animejs";
 import { Graphics } from "pixi.js";

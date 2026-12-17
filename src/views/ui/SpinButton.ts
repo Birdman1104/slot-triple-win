@@ -1,4 +1,4 @@
-import { lego } from "@armathai/lego";
+import { lego } from "../../lego";
 import { Container, Sprite } from "pixi.js";
 import { uiSpinBtnArrowL, uiSpinBtnBkgL, uiSpinBtnStopL, uiSpinDisabledBtnStopL } from "../../configs/spritesConfig";
 import { UIEvents } from "../../events/MainEvents";

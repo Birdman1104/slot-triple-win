@@ -2,13 +2,6 @@
 # yarn lockfile v1
 
 
-"@armathai/lego@^5.0.9":
-  version "5.0.9"
-  resolved "https://registry.npmjs.org/@armathai/lego/-/lego-5.0.9.tgz"
-  integrity sha512-jGB0+xnlya3l77EVnXAd1a7Xe0XzFp1fFeNRBwtDd0Fd7A5GCRrcZUma9b6sAwPHPcSnH8y/6vRXrs6kUG/vMw==
-  dependencies:
-    eventemitter3 "4.0.7"
-
 "@emnapi/runtime@^1.7.0":
   version "1.11.3"
   resolved "https://registry.yarnpkg.com/@emnapi/runtime/-/runtime-1.11.3.tgz#84257ae3b0531eb2aec1ffa23d70700da007ba95"

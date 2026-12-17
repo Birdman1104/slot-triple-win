@@ -1,4 +1,4 @@
-import { lego } from "@armathai/lego";
+import { lego } from "../lego";
 import anime from "animejs";
 import { Container, Graphics, Rectangle } from "pixi.js";
 import { reelShadowConfig } from "../configs/spritesConfig";

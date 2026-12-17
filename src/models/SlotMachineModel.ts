@@ -1,4 +1,4 @@
-import { lego } from "@armathai/lego";
+import { lego } from "../lego";
 import { SlotMachineViewEvents } from "../events/MainEvents";
 import { spin, SpinError } from "../slotLogic";
 import { last } from "../utils/Utils";
