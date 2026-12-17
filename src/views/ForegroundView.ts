@@ -1,5 +1,5 @@
 import { lego } from "@armathai/lego";
-import { PixiGrid, type ICellConfig } from "@armathai/pixi-grid";
+import { PixiGrid, type ICellConfig } from "../pixi-grid";
 import anime from "animejs";
 import { Graphics } from "pixi.js";
 import { getForegroundViewGridConfig } from "../configs/gridConfigs/foregroundViewGC";

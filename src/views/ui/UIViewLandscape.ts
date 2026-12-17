@@ -1,4 +1,4 @@
-import { PixiGrid, type ICellConfig } from "@armathai/pixi-grid";
+import { PixiGrid, type ICellConfig } from "../../pixi-grid";
 import { Container, Rectangle, type Sprite } from "pixi.js";
 import { getUIViewGridConfig } from "../../configs/gridConfigs/uiViewGC";
 import { uiButBonusBtnL, uiLineL, uiPortraitBkg } from "../../configs/spritesConfig";

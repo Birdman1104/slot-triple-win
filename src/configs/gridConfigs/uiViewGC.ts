@@ -1,4 +1,4 @@
-import { CellAlign, CellScale } from "@armathai/pixi-grid";
+import { CellAlign, CellScale } from "../../pixi-grid";
 import { isNarrowScreen, isSquareLikeScreen, lp } from "../../utils/Utils";
 
 export const getUIViewGridConfig = () => {

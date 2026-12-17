@@ -1,4 +1,4 @@
-import { CellScale } from "@armathai/pixi-grid";
+import { CellScale } from "../../pixi-grid";
 import { isNarrowScreen, lp } from "../../utils/Utils";
 
 export const getIntroViewGridConfig = () => {

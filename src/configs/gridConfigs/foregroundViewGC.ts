@@ -1,4 +1,4 @@
-import { CellScale } from "@armathai/pixi-grid";
+import { CellScale } from "../../pixi-grid";
 import { lp } from "../../utils/Utils";
 
 export const getForegroundViewGridConfig = () => {
